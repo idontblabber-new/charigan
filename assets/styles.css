@@ -1210,3 +1210,5 @@ html.tr #cur{transform:none}html.tr #cur img{opacity:.9;transition:none}
 .bv-thumbs button:hover{opacity:.9}
 .bv-thumbs img{width:100%;aspect-ratio:1240/1754;object-fit:cover}
 @media(max-width:640px){.bv-stage{position:relative;padding:10px}.bv-nav{position:absolute;bottom:14px;z-index:2;background:rgba(3,22,18,.7)}.bv-prev{left:14px}.bv-next{right:14px}.bv-dl span{display:none}.bv-dl{padding:0 13px}.bv-t{font-size:.95rem}.bv-thumbs button{width:42px}}
+
+.vid.fb img{position:absolute;inset:0;margin:auto;width:32%;height:auto;max-height:45%;object-fit:contain;opacity:.9}.vid.fb:hover img{opacity:1}
